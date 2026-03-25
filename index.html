@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investigación de Operaciones - UNEZ</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="logo_unez.png" alt="Logo UNEZ" class="logo">
+            <h1>UNIVERSIDAD EMILIANO ZAPATA</h1>
+            <p class="subtitle">Ingeniería en Sistemas Computacionales</p>
+        </header>
+
+        <div class="portada">
+            <h2>Materia: Investigación de Operaciones</h2>
+            <h3>Mtro. Rhuskin de Jesús Ruiz Luna</h3>
+            <div class="equipo">
+                <h4>Integrantes:</h4>
+                <ul>
+                    <li>Victor Raúl Alvarado Mejia</li>
+                    <li>Karol Ezequiel Cortes Soriano</li>
+                </ul>
+            </div>
+        </div>
+
+        <nav>
+            <button onclick="setMetodo('grafico')">Método Gráfico</button>
+            <button onclick="setMetodo('simplex')">Simplex / Gran M</button>
+        </nav>
+
+        <main>
+            <h2 id="titulo-metodo">Seleccione un método</h2>
+            <div id="config-panel" class="panel"></div>
+            <div id="data-panel" class="panel"></div>
+            
+            <div id="canvas-container" style="display:none; max-width: 600px; margin: 0 auto;">
+                <canvas id="mainChart"></canvas>
+            </div>
+
+            <div id="output"></div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
